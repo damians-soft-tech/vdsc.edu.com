@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VDSC - Vision Development Science College</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER (STICKY) -->
+<header class="header">
+  <div class="logo">VDSC</div>
+
+  <nav class="nav">
+    <a onclick="showPage('home')">Home</a>
+    <a onclick="showPage('academics')">Academics</a>
+    <a onclick="showPage('director')">Director</a>
+    <a onclick="showPage('admissions')">Admission</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="page active hero">
+
+  <h1>VISION DEVELOPMENT SCIENCE COLLEGE UKPA</h1><br>
+  <p class="motto">Vision is Wealth</p>
+
+  <p>
+    Welcome to VDSC <br><br>A modern institution built on discipline, excellence,
+    and leadership development.
+  </p>
+
+  <p>
+    We provide structured education from Kindergarten to Senior Secondary level.
+  </p>
+
+  <button onclick="showPage('admissions')">Apply for Admission</button>
+
+  <hr>
+  <br>
+  <h2>About VDSC</h2>
+  <p><br>
+    We nurture students into responsible leaders through academic and moral excellence.<br>
+  </p>
+
+  <p>
+    Every learner is guided to achieve full potential in a structured environment.
+  </p><br>
+
+  <hr>
+
+  <br><h2>Facilities</h2><br>
+
+  <ul class="left">
+    <li>Modern smart classrooms</li>
+    <li>Science laboratory</li>
+    <li>ICT / Computer training</li>
+    <li>Library resources</li>
+    <li>Sports activities</li>
+  </ul><br>
+
+  <hr>
+<br>
+  <h2>Contact Information</h2><br>
+
+  <p>
+    Email:
+    <a href="mailto:vdscukpa@gmail.com">vdscukpa@gmail.com</a>
+  </p>
+
+  <p>
+    Location:
+    <a href="https://www.google.com/maps/search/Zenda+Check+Point,+Ukpa,+Benue+State" target="_blank">
+      Zenda Check Point, Ukpa, Benue State, Nigeria
+    </a>
+  </p>
+
+  <!-- NAVY CONTACT FOOTER -->
+  <div class="page-footer">
+    <p>📧 vdscukpa@gmail.com | 📍 Ukpa, Benue State, Nigeria</p>
+  </div>
+
+</section>
+
+<!-- ACADEMICS -->
+<section id="academics" class="page section alt">
+
+
+<h2>Our Academic Structure</h2>
+<ul>
+Our school is carefully structured to support learners at every stage of their educational journey, ensuring a strong foundation, steady growth, and successful preparation for higher education and future careers.
+<li><h3>Kindergarten:</h3></li>
+At this stage, we introduce young learners to the basics of education in a warm, safe, and playful environment. Children develop early communication skills, social interaction, creativity, and foundational learning habits that prepare them for formal schooling.
+<li><h3>Nursery Foundation</h3></li>
+Our nursery program builds on early childhood development by strengthening literacy, numeracy, and motor skills. We use engaging teaching methods to make learning enjoyable while preparing pupils for primary education.
+ <li><h3>Primary School</h3></li>
+In our primary section, students are guided through a balanced curriculum that builds strong competence in core subjects such as English, Mathematics, Basic Science, and Social Studies. We focus on discipline, confidence, and academic excellence.
+<li><h3>Junior Secondary School (JSS 1 - 3)</h3></li>
+At this level, learners are introduced to a broader range of subjects designed to expand their knowledge and critical thinking abilities. We also begin structured preparation for external examinations while reinforcing moral values and responsibility.
+<li><h3>Senior Secondary School (SSS 1 - 3)</h3></li>
+Our senior secondary program is focused on academic excellence and career preparation. Students are trained intensively in their chosen subject combinations to prepare them for higher education and future opportunities.<br><br>
+We prepare students thoroughly for WAEC (West African Examinations Council) and NECO (National Examinations Council) examinations, ensuring they are fully equipped with the knowledge, skills, and confidence needed to excel and succeed.
+
+
+  <h3>— Academic Department</h3>
+  </ul>
+
+  <div class="page-footer">
+    <p>📧 vdscukpa@gmail.com | 📍 Ukpa, Benue State, Nigeria</p>
+  </div>
+
+</section>
+
+<!-- DIRECTOR -->
+<section id="director" class="page section">
+
+  <h2>Message from the Director</h2>
+
+  <p class="quote">
+    “Education is transformation. At VDSC, we build minds that shapes the future.”
+  </p>
+  <p>
+    It is my pleasure to welcome you into a learning environment built on purpose, discipline, and excellence. As Director, I want every student to understand that greatness is not reserved for a few—it is built daily through consistency, hard work, and the courage to keep going even when things feel difficult.
+    <br><br>
+    Education here is more than classrooms and textbooks; it is the shaping of your mindset, your character, and your future. We believe that every learner carries a seed of potential, and it is our responsibility to help that seed grow into something strong, impactful, and meaningful.
+To our students, I encourage you to dream boldly, work diligently, and never underestimate what you can become.<br><br> Challenges will come, but they are not barriers—they are stepping stones.<br> <br>To parents and guardians, your support remains a powerful force in this journey, and together we are building not just educated individuals, but responsible leaders of tomorrow. Let us continue to strive for excellence, embrace discipline, and remain committed to becoming the very best version of ourselves in all we do.
+  </p>
+
+  <h3>— Educator Ogbu David Otor</h3>
+
+  <div class="page-footer">
+    <p>📧 vdscukpa@gmail.com | 📍 Ukpa, Benue State, Nigeria</p>
+  </div>
+
+</section>
+
+
+
+<style>
+  
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* COLORS */
+:root {
+  --pink: #ff2e93;
+  --navy: #071a3a;
+  --light: #ffe6f3;
+}
+
+/* STICKY HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--pink);
+  padding: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* LOGO */
+.logo {
+  color: white;
+  font-weight: bold;
+}
+
+/* CENTER NAV */
+.nav {
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  gap: 12px;
+}
+
+.nav a {
+  color: white;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* PAGES */
+.page {
+  display: none;
+  opacity: 0;
+  padding: 40px 15px;
+}
+
+.page.active {
+  display: block;
+  animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(10px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* HOME */
+.hero {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+}
+
+/* LIGHT BACKGROUND */
+.section {
+  background: var(--light);
+  line-height: 1.8;
+}
+
+/* LEFT ALIGN FIX */
+.left {
+  text-align: left;
+  margin-left: 20px;
+}
+
+/* BUTTON */
+button {
+  margin-top: 15px;
+  padding: 10px 15px;
+  background: var(--pink);
+  border: none;
+  color: white;
+}
+
+/* LINKS FIX (VISIBLE NOW) */
+a {
+  color: yellow;
+  font-weight: bold;
+}
+
+/* PAGE FOOTER (NAVY STRIP ON EVERY PAGE) */
+.page-footer {
+  margin-top: 30px;
+  background: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 12px;
+}
+
+/* QUOTE */
+.quote {
+  font-style: italic;
+  margin: 15px 0;
+}
+</style>
+
+
+
+<!-- ADMISSION -->
+<section id="admissions" class="page section alt">
+
+  <h2>Admission</h2>
+We welcome all prospective students into our learning community. Our admission process is simple, transparent, and designed to ensure that every applicant is given a fair opportunity to join the school. Parents and guardians are encouraged to follow the steps below carefully to complete the admission process.<br><br>
+To begin, applicants are required to <b>fill out the admission form</b>, which can be obtained from the school or through the official admission portal. This form collects basic information about the student and helps us understand their academic background and class placement.<br><br>
+After completing the form, applicants <b>must submit a recent passport photograph of the student</b>. This is used for identification purposes and official school records.
+In addition, applicants are expected to provide previous academic results or report cards. These documents help us assess the student’s performance and ensure they are placed in the appropriate class level for their development.<br><br>
+Finally, applicants are required to sit for a <b>Comon entrance test</b>. This test helps us evaluate the student’s readiness and ensure they are properly prepared for the academic standard of the school.
+Once all requirements are met and successfully reviewed, successful applicants will be contacted for final admission confirmation and further enrollment details.
+
+  <h3>— Administrative block</h3>
+  
+  <div class="page-footer">
+    <p>📧 vdscukpa@gmail.com | 📍 Ukpa, Benue State, Nigeria</p>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
